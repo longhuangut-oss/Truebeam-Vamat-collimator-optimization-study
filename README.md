@@ -1,4 +1,4 @@
-# Automated 20°-Segmented Collimator Angle Optimization for Clinical TrueBeam VMAT
+# Automated Segmented Collimator Angle Optimization for Clinical TrueBeam VMAT
 
 In-silico medical physics simulation and manuscript package evaluating 20°-segmented per-sector collimator angle optimization (18 contiguous sub-arcs across a 358° `181°–179°` TrueBeam full arc) versus fixed-collimator VMAT (`1Arc_Coll0`, `1Arc_Coll30`, and clinical `2Arc_Coll30_330`) across Prostate and Head-and-Neck cohorts.
 

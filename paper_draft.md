@@ -1,4 +1,4 @@
-# Automated 20°-Segmented Collimator Angle Optimization for Clinical TrueBeam VMAT in Prostate and Head-and-Neck Radiotherapy: Dosimetric Gains and Delivery Trade-Offs
+# Automated Segmented Collimator Angle Optimization for Clinical TrueBeam VMAT in Prostate and Head-and-Neck Radiotherapy: Dosimetric Gains, Optimal Sector Granularity, and Delivery Trade-Offs
 
 ## Abstract
 
