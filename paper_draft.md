@@ -31,8 +31,8 @@ In this study, we build a first-principles 3D Varian TrueBeam 6 MV Millennium 12
 
 ## 2. Materials and Methods
 
-### 2.1 Synthetic Clinical Prostate and Head-and-Neck Phantom Cohort
-Eight 3D anatomical phantoms were generated on an isotropic 3.0 mm voxel grid in IEC 61217 patient coordinates ($x$: Left/Right, $y$: Anterior/Posterior, $z$: Superior/Inferior, isocenter at origin), representing clinical target and OAR volumes across two primary VMAT disease sites (Table 1):
+### 2.1 In-House Synthetic Prostate and Head-and-Neck Digital Phantom Cohort
+Eight 3D digital anatomical phantoms were constructed in-house using analytical geometric primitives voxelized on an isotropic 3.0 mm grid in IEC 61217 patient coordinates ($x$: Left/Right, $y$: Anterior/Posterior, $z$: Superior/Inferior, isocenter at origin). Phantom geometries, target–OAR concavities, and organ volumes were modeled after the AAPM Task Group 119 synthetic prostate and head-and-neck IMRT/VMAT commissioning benchmarks [18], RTOG consensus guidelines for prostate and pelvic lymph node volumes [19], and international consensus guidelines for H&N OAR delineation [20], spanning two primary VMAT disease sites (Table 1):
 
 - **Prostate Cohort (4 cases, $D_{\text{Rx}} = 78\text{ Gy}$ in 39 fractions, 2.0 Gy/fx; grid $88 \times 72 \times 60$):**
   1. `Prostate_Simple` (PTV = 57.3 cm³): Convex prostate-only low-risk control abutting anterior bladder (114.5 cm³), posterior rectum (86.0 cm³), and bilateral femoral heads (191.3 cm³).
@@ -309,6 +309,9 @@ Splitting a standard 358° Varian TrueBeam VMAT arc (`181°–179°`) into anato
 15. Paddick I. A simple scoring ratio to index the conformity of radiosurgical treatment plans. *J Neurosurg*. 2000;93(Suppl 3):219–222.
 16. ICRU Report 83. Prescribing, Recording, and Reporting Photon-Beam Intensity-Modulated Radiation Therapy (IMRT). *J ICRU*. 2010;10(1):1–106.
 17. Marks LB, Yorke ED, Jackson A, et al. Use of normal tissue complication probability models in the clinic (QUANTEC). *Int J Radiat Oncol Biol Phys*. 2010;76(3 Suppl):S10–S19.
+18. Ezzell GA, Burmeister JW, Dogan N, et al. IMRT commissioning: multiple institution planning and dosimetry comparisons, a report from AAPM Task Group 119. *Med Phys*. 2009;36(11):5359–5373.
+19. Lawton CAF, Michalski J, El-Naqa I, et al. RTOG GU radiation oncology specialists reach consensus on pelvic lymph node volumes for high-risk prostate cancer. *Int J Radiat Oncol Biol Phys*. 2009;74(2):383–387.
+20. Brouwer CL, Steenbakkers RJHM, Bourhis J, et al. CT-based delineation of organs at risk in the head and neck region: DAHANCA, EORTC, GORTEC, HKNPCSG, NCIC CTG, NCRI, NRG Oncology and TROG consensus guidelines. *Radiother Oncol*. 2015;117(1):83–90.
 
 ---
 
